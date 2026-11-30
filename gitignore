@@ -1,0 +1,8 @@
+.env
+*.key
+agent_data/
+scores.json
+ratings.jsonl
+__pycache__/
+.ipynb_checkpoints/
+*.mp4
