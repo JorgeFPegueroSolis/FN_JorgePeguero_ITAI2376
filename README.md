@@ -88,22 +88,22 @@ The full results are in `evaluation/` and in `docs/`.
 ## Repository structure
 
 ```
-FN_Code_JorgePeguero_Group_ITAI2376/
+FN_JorgePeguero_ITAI2376/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── react_research_agent.ipynb
+├── FN_Notebook_JorgePeguero_ITAI2376.ipynb
 ├── evaluation/
 │   ├── eval_baseline_scored.csv
 │   ├── eval_after_feedback_scored.csv
 │   ├── eval_report_baseline.txt
 │   └── eval_report_after_feedback.txt
 └── docs/
-    ├── agent_graph.png
-    ├── FN_Proposal_JorgePeguero_Group_ITAI2376.pdf
-    ├── FN_Report_JorgePeguero_Group_ITAI2376.pdf
-    ├── FN_Development_JorgePeguero_Group_ITAI2376.pdf
-    └── evaluation_report.pdf
+    ├── FN_Proposal_JorgePeguero_ITAI2376.pdf
+    ├── FN_Report_JorgePeguero_ITAI2376.pdf
+    ├── FN_Code_JorgePeguero_ITAI2376.pdf
+    └── FN_Evaluation_JorgePeguero_ITAI2376.pdf
+    └── FN_Video_JorgePeguero_ITAI2376.mp4
 ```
 
 ## Safety note
