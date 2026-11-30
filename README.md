@@ -40,12 +40,12 @@ START -> validate -> agent <-> tools (duck_search, read_sources)
 
 ## Setup and run (Google Colab)
 
-1. Open `react_research_agent.ipynb` in Google Colab.
-2. Add your key as a Colab secret named `GEMINI_API_KEY` (the key icon in the left sidebar) and give the notebook access to it. **The notebook does not contain any key.**
-3. Run the first cell to install the packages (`pip install -r requirements.txt` also works outside Colab).
-4. In the settings cell, `USE_DRIVE = True` saves `scores.json` and the evaluation files in Google Drive (`MyDrive/agent_data`). Set it to `False` to save them in the Colab session only.
-5. Run all cells with **Runtime, Run all**.
-6. The last cell starts the Gradio app. Type a research question, open the grey steps to follow the agent, and rate the answer with the stars.
+1. Open the notebook in Google Colab.
+3. Add your key as a Colab secret named `GEMINI_API_KEY` (the key icon in the left sidebar) and give the notebook access to it. **The notebook does not contain any key.**
+4. Run the first cell to install the packages (`pip install -r requirements.txt` also works outside Colab).
+5. In the settings cell, `USE_DRIVE = True` saves `scores.json` and the evaluation files in Google Drive (`MyDrive/agent_data`). Set it to `False` to save them in the Colab session only.
+6. Run all cells with **Runtime, Run all**.
+7. The last cell starts the Gradio app. Type a research question, open the grey steps to follow the agent, and rate the answer with the stars.
 
 To run the evaluation, run the evaluation cells. They write `questions.txt` and `questions_rerun.txt` and produce the reports in the data folder.
 
